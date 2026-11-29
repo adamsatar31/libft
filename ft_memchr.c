@@ -6,13 +6,12 @@
 /*   By: asatar <asatar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 17:06:10 by asatar            #+#    #+#             */
-/*   Updated: 2026/11/29 00:03:01 by asatar           ###   ########.fr       */
+/*   Updated: 2026/11/29 00:42:47 by asatar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void *memchr(const void *s, int c, size_t n);
 void	*ft_memchr(const void *s, int c, size_t n)
 {
 	const unsigned char	*p;
