@@ -6,11 +6,11 @@
 /*   By: asatar <asatar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 12:56:21 by asatar            #+#    #+#             */
-/*   Updated: 2026/11/20 12:56:22 by asatar           ###   ########.fr       */
+/*   Updated: 2026/11/29 00:12:13 by asatar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <unistd.h>
+#include "libft.h"
 
 void	ft_putnbr_fd(int n, int fd)
 {

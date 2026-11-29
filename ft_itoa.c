@@ -1,6 +1,6 @@
 #include "libft.h"
 
-static	size_t	ft_len(int n)
+static size_t	ft_len(int n)
 {
 	size_t	len;
 
@@ -14,6 +14,7 @@ static	size_t	ft_len(int n)
 	}
 	return (len);
 }
+
 char	*ft_itoa(int n)
 {
 	char	*str;

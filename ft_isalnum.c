@@ -1,20 +1,20 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   isalnum.c                                          :+:      :+:    :+:   */
+/*   ft_isalnum.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: asatar <asatar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 14:17:15 by asatar            #+#    #+#             */
-/*   Updated: 2026/11/13 11:58:24 by asatar           ###   ########.fr       */
+/*   Updated: 2026/11/28 22:50:54 by asatar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
- int	ft_isalnum(int c)
- {
-	if(ft_isalpha(c) || ft_isdigit(c))
+int	ft_isalnum(int c)
+{
+	if (ft_isalpha(c) || ft_isdigit(c))
 		return (1);
 	return (0);
- }
+}

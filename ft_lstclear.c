@@ -6,7 +6,7 @@
 /*   By: asatar <asatar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 18:56:27 by asatar            #+#    #+#             */
-/*   Updated: 2026/11/27 22:09:28 by asatar           ###   ########.fr       */
+/*   Updated: 2026/11/29 00:37:31 by asatar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,15 +14,14 @@
 
 void	ft_lstclear(t_list **lst, void (*del)(void *))
 {
-	t_list*	tmp;
-	
+	t_list	*tmp;
+
 	if (!lst || !del)
 		return ;
 	while (*lst)
 	{
 		tmp = (*lst)->next;
-		ft_lstdelone(*lst, del)
+		ft_lstdelone(*lst, del);
 		*lst = tmp;
 	}
 }
-	

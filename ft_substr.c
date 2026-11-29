@@ -6,7 +6,7 @@
 /*   By: asatar <asatar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 17:38:33 by asatar            #+#    #+#             */
-/*   Updated: 2026/11/20 19:23:07 by asatar           ###   ########.fr       */
+/*   Updated: 2026/11/29 00:07:40 by asatar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,13 +16,13 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
 	size_t	slen;
 	size_t	sublen;
-	char	*substring
-	
+	char	*substring;
+
 	if (!s)
-		return(NULL);
-	slen = ft_strlen(s)
+		return (NULL);
+	slen = ft_strlen(s);
 	if (start >= slen)
-		return (ft_strdup(""))
+		return (ft_strdup(""));
 	sublen = slen - start;
 	if (len < sublen)
 		sublen = len;
