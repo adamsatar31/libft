@@ -6,7 +6,7 @@
 /*   By: asatar <asatar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 17:37:24 by asatar            #+#    #+#             */
-/*   Updated: 2026/11/29 23:50:10 by asatar           ###   ########.fr       */
+/*   Updated: 2026/11/30 11:48:13 by asatar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,3 +30,13 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	}
 	return (dest);
 }
+/* #include <stdio.h>
+
+int	main(void)
+{
+	char	dst[10];
+
+	ft_memcpy(dst, "hello", 6);
+	printf("%s\n", dst); // hello
+	return (0);
+} */

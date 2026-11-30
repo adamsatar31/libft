@@ -6,7 +6,7 @@
 /*   By: asatar <asatar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/29 00:37:45 by asatar            #+#    #+#             */
-/*   Updated: 2026/11/29 00:43:57 by asatar           ###   ########.fr       */
+/*   Updated: 2026/11/30 14:22:08 by asatar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -89,3 +89,23 @@ char	**ft_split(char const *s, char c)
 		return (NULL);
 	return (fill_words(arr, s, c));
 }
+/* #include <stdio.h>
+
+int	main(void)
+{
+	char	**arr;
+	int		i;
+
+	arr = ft_split("  ola  mundo 42 ", ' ');
+	if (!arr)
+		return (1);
+	i = 0;
+	while (arr[i])
+	{
+		printf("[%s]\n", arr[i]); // [ola] [mundo] [42]
+		free(arr[i]);
+		i++;
+	}
+	free(arr);
+	return (0);
+} */

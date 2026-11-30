@@ -6,7 +6,7 @@
 /*   By: asatar <asatar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 19:48:14 by asatar            #+#    #+#             */
-/*   Updated: 2026/11/29 00:03:25 by asatar           ###   ########.fr       */
+/*   Updated: 2026/11/30 11:50:42 by asatar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,3 +27,12 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 		return (0);
 	return (str1[i] - str2[i]);
 }
+/* #include <stdio.h>
+
+int	main(void)
+{
+	printf("%d\n", ft_memcmp("abc", "abc", 3)); // 0
+	printf("%d\n", ft_memcmp("abc", "abd", 3)); // negativo
+	printf("%d\n", ft_memcmp("abc", "abd", 2)); // 0
+	return (0);
+} */

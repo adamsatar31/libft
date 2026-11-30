@@ -6,7 +6,7 @@
 /*   By: asatar <asatar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 12:56:38 by asatar            #+#    #+#             */
-/*   Updated: 2026/11/29 00:07:21 by asatar           ###   ########.fr       */
+/*   Updated: 2026/11/30 14:05:19 by asatar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,3 +29,14 @@ char	*ft_strdup(const char *s)
 	copy[i] = '\0';
 	return (copy);
 }
+/* #include <stdio.h>
+
+int	main(void)
+{
+	char	*s;
+
+	s = ft_strdup("hello");
+	printf("%s\n", s); // hello
+	free(s);
+	return (0);
+} */

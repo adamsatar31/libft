@@ -6,7 +6,7 @@
 /*   By: asatar <asatar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 18:56:27 by asatar            #+#    #+#             */
-/*   Updated: 2026/11/29 00:37:31 by asatar           ###   ########.fr       */
+/*   Updated: 2026/11/30 17:11:35 by asatar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,3 +25,15 @@ void	ft_lstclear(t_list **lst, void (*del)(void *))
 		*lst = tmp;
 	}
 }
+/* #include <stdio.h>
+
+int	main(void)
+{
+	t_list	*lst;
+
+	lst = ft_lstnew(ft_strdup("a"));
+	lst->next = ft_lstnew(ft_strdup("b"));
+	ft_lstclear(&lst, free);
+	printf("%p\n", lst);
+	return (0);
+} */

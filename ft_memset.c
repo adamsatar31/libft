@@ -6,7 +6,7 @@
 /*   By: asatar <asatar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 14:34:29 by asatar            #+#    #+#             */
-/*   Updated: 2026/11/29 22:33:04 by asatar           ###   ########.fr       */
+/*   Updated: 2026/11/30 11:47:56 by asatar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,3 +26,13 @@ void	*ft_memset(void *s, int c, size_t n)
 	}
 	return (s);
 }
+/* #include <stdio.h>
+
+int	main(void)
+{
+	char	s[] = "abcdef";
+
+	ft_memset(s, 'x', 3);
+	printf("%s\n", s); // xxxdef
+	return (0);
+} */

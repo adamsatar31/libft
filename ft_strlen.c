@@ -6,7 +6,7 @@
 /*   By: asatar <asatar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 14:18:39 by asatar            #+#    #+#             */
-/*   Updated: 2026/11/29 20:04:53 by asatar           ###   ########.fr       */
+/*   Updated: 2026/11/30 15:20:32 by asatar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,3 +21,13 @@ size_t	ft_strlen(const char *s)
 		i++;
 	return (i);
 }
+// #include <stdio.h>
+// #include <string.h>
+
+// int	main(void)
+// {
+// 	char arr[] = "ola";
+// 	printf("%lu", ft_strlen(arr));
+// 	// printf("%lu", strlen(NULL));
+// 	return(0);
+// }
