@@ -6,7 +6,7 @@
 /*   By: asatar <asatar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 15:07:37 by asatar            #+#    #+#             */
-/*   Updated: 2026/11/29 00:05:24 by asatar           ###   ########.fr       */
+/*   Updated: 2026/11/29 23:47:35 by asatar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,6 +24,6 @@ char	*ft_strrchr(const char *s, int c)
 		s++;
 	}
 	if ((char)c == '\0')
-		return ((char *)s);
+		last = s;
 	return ((char *)last);
 }
